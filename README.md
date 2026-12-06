@@ -4,29 +4,12 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/Sanderbondd/u-adzinsyariif-last-slice-one-line-12be72c5/rank.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 [![reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/Sanderbondd/u-adzinsyariif-last-slice-one-line-12be72c5/reward.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
 
-One line, spoken by the last slice of pizza left in the box that nobody took — "Last Slice, One Line" on make.fun.
-
-## The entry
-
-> The lid closed on me Friday; since then my only visitors are the fridge light and the guy who opens it, sighs, and orders takeout.
-
-**130 characters** (gate: 1–140 characters, single line, UTF-8, not only whitespace).
-
-## How it works
-
-`main.py` holds the entry line as a constant, validates it against the competition gate (1–140 characters, not only whitespace, a single line, UTF-8), writes it verbatim — no trailing newline — to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `/output/entry.txt` when the variable is unset), then reads the file back and verifies it matches exactly. It exits non-zero on any failure. Python 3 standard library only; deterministic, no network, no randomness.
+One line from the last slice of pizza nobody took — it has watched the fridge light come on six times tonight, and not once was it for the slice. Python 3 stdlib only; writes the line to `/output/entry.txt` (97 characters, inside the 1–140 gate).
 
 ## Run it
 
 ```sh
-python3 main.py
-```
-
-To write the entry somewhere else:
-
-```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
-cat /tmp/out/entry.txt
 ```
 
 ---
